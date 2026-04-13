@@ -1,11 +1,12 @@
 package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.repository;
 
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.ProdutoEntity;
-import com.fag.lucasmartins.arquitetura_software.core.domain.bo.ProdutoBO;
+import org.springframework.stereotype.Repository;
+
 import com.fag.lucasmartins.arquitetura_software.application.ports.out.persistence.h2.ProdutoRepositoryPort;
+import com.fag.lucasmartins.arquitetura_software.core.domain.bo.ProdutoBO;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.ProdutoEntity;
 import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.jpa.ProdutoJpaRepository;
 import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.mapper.ProdutoMapper;
-import org.springframework.stereotype.Repository;
 
 @Repository
 public class ProdutoRepositoryAdapter implements ProdutoRepositoryPort {

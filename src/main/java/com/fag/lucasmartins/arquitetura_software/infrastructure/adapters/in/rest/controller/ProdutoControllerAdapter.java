@@ -2,7 +2,7 @@ package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.in.res
 
 import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.in.rest.mapper.ProdutoDTOMapper;
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.ProdutoBO;
-import com.fag.lucasmartins.arquitetura_software.application.ports.in.service.ProdutoServicePort;
+import com.fag.lucasmartins.arquitetura_software.application.ports.in.ProdutoServicePort;
 import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.in.rest.dto.ProdutoDTO;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
